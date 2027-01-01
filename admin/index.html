@@ -1,0 +1,25 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "katalog"
+    label: "Ürün İlanları"
+    files:
+      - label: "Tüm İlanlar"
+        name: "urun_listesi"
+        file: "urunler.json"
+        fields:
+          - label: "İlan Listesi"
+            name: "urunler"
+            widget: "list"
+            summary: "{{fields.din}} - {{fields.ad}}"
+            fields:
+              - { label: "Fotoğraf Yükle", name: "resim", widget: "image" }
+              - { label: "Kategori Seç", name: "kategori", widget: "select", options: ["Cıvata", "Vida", "Somun", "Pul", "Dübel", "Diğer"], default: "Cıvata" }
+              - { label: "İlan Başlığı (Ürün Adı)", name: "ad", widget: "string", hint: "Örn: Altı Köşe Başlı Cıvata" }
+              - { label: "DIN / ISO Kodu", name: "din", widget: "string", required: false, hint: "Örn: DIN 933 (Yoksa boş bırakın)" }
+              - { label: "Mevcut Ölçüler", name: "olculer", widget: "string", hint: "Örn: M6x20, M8x30, M10x40" }
