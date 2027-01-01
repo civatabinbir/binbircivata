@@ -1,105 +1,711 @@
 {
   "urunler": [
-    { "kategori": "Özel İmalat", "din": "CNC TORNA", "ad": "Teknik Resme/Numuneye Göre Özel Cıvata ve Mil İmalatı", "olculer": "Çelik, Paslanmaz, Pirinç, Alüminyum", "resim": "" },
-    { "kategori": "Özel İmalat", "din": "ÖZEL CIVATA", "ad": "Özel Kafa Formlu, T Başlı, Kare ve Faturalı Cıvatalar", "olculer": "M4 - M64 / Özel Hatve", "resim": "" },
-    { "kategori": "Özel İmalat", "din": "ÖZEL SOMUN", "ad": "CNC Fason Özel Ölçü Somun, Burç ve Flanş İmalatı", "olculer": "Teknik Resme Göre İmalat", "resim": "" },
-    { "kategori": "Özel İmalat", "din": "ÖZEL ANKRAJ", "ad": "L, J ve U Tipi Temel Ankrajı ve Çift Taraflı Saplamalar", "olculer": "M8 - M64 / Özel Boylar", "resim": "" },
-    { "kategori": "Özel İmalat", "din": "ÖZEL PİM", "ad": "Sertleştirilmiş Taşlanmış Özel Pim ve Kama İmalatı", "olculer": "Hassas Toleranslı Üretim", "resim": "" },
-    { "kategori": "Özel İmalat", "din": "ÖZEL TRAPEZ", "ad": "Tek/Çok Ağızlı Trapez Mil, Sonsuz Vida ve Bronz Somun", "olculer": "Sağ / Sol Diş", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 7504-K", "ad": "Altıköşe Başlı Matkap Uçlu (Akıllı) Vida", "olculer": "4,2x13 - 6,3x150 mm", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 7504-P", "ad": "Havşa Başlı Matkap Uçlu (Akıllı) Vida", "olculer": "3,5x13 - 4,8x50 mm", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 7504-N", "ad": "Silindir Başlı Matkap Uçlu (Akıllı) Vida", "olculer": "3,5x13 - 4,8x50 mm", "resim": "" },
-    { "kategori": "Vida", "din": "PUL BAŞLI", "ad": "Pul Başlı (Flanşlı) Matkap Uçlu Akıllı Vida", "olculer": "4,2x13 - 4,2x50 mm", "resim": "" },
-    { "kategori": "Vida", "din": "KANATLI AKILLI", "ad": "Kanatlı Havşa Başlı Ahşap-Metal Akıllı Vida", "olculer": "4,2x32 - 6,3x100 mm", "resim": "" },
-    { "kategori": "Vida", "din": "ÇATI VİDASI", "ad": "EPDM Contalı Sandviç Panel ve Trapez Çatı Vidası", "olculer": "5,5x25 - 6,3x175 mm", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 103", "ad": "Trapez Dişli Mil / Vida (Sağ ve Sol Diş)", "olculer": "Tr10x2 - Tr50x8", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 103 SOMUN", "ad": "Altıköşe Çelik Trapez Somun (Sağ / Sol)", "olculer": "Tr10x2 - Tr50x8", "resim": "" },
-    { "kategori": "Somun", "din": "BRONZ TRAPEZ", "ad": "Yuvarlak ve Flanşlı Bronz Trapez Somun", "olculer": "Tr10x2 - Tr50x8", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 471", "ad": "Dış (Mil) Segmanı (Yay Çeliği / Paslanmaz)", "olculer": "4 mm - 150 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 472", "ad": "İç (Delik) Segmanı (Yay Çeliği / Paslanmaz)", "olculer": "8 mm - 150 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 6799", "ad": "Ay (E) Segman (Mil Geçme Emniyet Segmanı)", "olculer": "1,5 mm - 30 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 7993", "ad": "Yuvarlak Kesitli Tel Segman (İç / Dış)", "olculer": "6 mm - 100 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 983 / 984", "ad": "Dıştan ve İçten Kulaklı Emniyet Segmanı", "olculer": "10 mm - 100 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 5406", "ad": "MB Rulman Emniyet Pulu", "olculer": "MB00 - MB20", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 7985", "ad": "Yıldız Silindir Başlı Metrik Makine Vidası", "olculer": "M2 - M10", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 965", "ad": "Yıldız Havşa Başlı Metrik Makine Vidası", "olculer": "M2 - M10", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 966", "ad": "Yıldız Havşa Mercimek Başlı Metrik Vida", "olculer": "M2 - M10", "resim": "" },
-    { "kategori": "Vida", "din": "RYSB", "ad": "Pul Başlı Yıldız Metrik Makine Vidası", "olculer": "M3 - M8", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 84 / 963", "ad": "Düz Tornavida Ağızlı Silindir ve Havşa Vida", "olculer": "M2 - M10", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 7981 / 7982", "ad": "Yıldız Silindir ve Havşa Başlı Sac Vidası", "olculer": "2,2 - 6,3 mm", "resim": "" },
-    { "kategori": "Vida", "din": "BULDEX", "ad": "Beton ve Pencere Montaj Vidası", "olculer": "7,5x42 - 7,5x212 mm", "resim": "" },
-    { "kategori": "Vida", "din": "SUNTA VİDASI", "ad": "Yıldız Havşa Başlı Sunta ve MDF Vidası", "olculer": "3,0x12 - 6,0x120 mm", "resim": "" },
-    { "kategori": "Vida", "din": "ALÇIPAN VİDASI", "ad": "Sivri ve Matkap Uçlu Fosfatlı Alçıpan Vidası", "olculer": "3,5x25 - 3,5x55 mm", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 571", "ad": "Altıköşe Başlı Ağaç (Trifon) Vidası", "olculer": "M5 - M16", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 913 / 914", "ad": "Küt ve Sivri Uçlu Setskur Vida", "olculer": "M3 - M20", "resim": "" },
-    { "kategori": "Vida", "din": "DIN 915 / 916", "ad": "Pim ve Çukur Uçlu Setskur Vida", "olculer": "M3 - M20", "resim": "" },
-    { "kategori": "Vida", "din": "PIN-TORX", "ad": "Güvenlik (Ortası Pimli Torx) Vidası", "olculer": "M3 - M12", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 933", "ad": "Altıköşe Başlı Tam Diş Cıvata (8.8/10.9/A2-A4)", "olculer": "M1,6 - M64", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 931", "ad": "Altıköşe Başlı Yarım Diş Cıvata (8.8/10.9/A2-A4)", "olculer": "M3 - M64", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 960 / 961", "ad": "Altıköşe Başlı İnce Diş Cıvata (Tam/Yarım Diş)", "olculer": "M8x1 - M24x2", "resim": "" },
-    { "kategori": "Cıvata", "din": "ASME B18.2.1", "ad": "Whitworth Altıköşe Cıvata (UNC - UNF)", "olculer": "1/4 - 1 1/2 inç", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 912", "ad": "Allen Başlı İmbus Cıvata (8.8/10.9/12.9/A2-A4)", "olculer": "M1,6 - M64", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 7991", "ad": "Havşa Başlı İmbus Cıvata (10.9 / Paslanmaz)", "olculer": "M3 - M24", "resim": "" },
-    { "kategori": "Cıvata", "din": "ISO 7380", "ad": "Bombe (Mantar) ve Flanşlı İmbus Cıvata", "olculer": "M3 - M16", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 7984", "ad": "İnce (Alçak) Kafa İmbus Cıvata", "olculer": "M3 - M20", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 6921", "ad": "Flanşlı Altıköşe Başlı Cıvata", "olculer": "M5 - M16", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 603", "ad": "Yassı Baş Dibi Dört Köşe Taşıyıcı Cıvata", "olculer": "M5 - M20", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 6914", "ad": "HV Çelik Konstrüksiyon Cıvatası (10.9)", "olculer": "M12 - M36", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 609 / 610", "ad": "Altıköşe Başlı Faturalı Geçme Cıvata", "olculer": "M8 - M30", "resim": "" },
-    { "kategori": "Cıvata", "din": "ISO 7379", "ad": "Faturalı (Omuzlu) İmbus Kalıp Cıvatası", "olculer": "M5 - M20", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 444", "ad": "Gözlü (Delikli) Cıvata", "olculer": "M5 - M24", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 186 / 261", "ad": "T Başlı Kanal Cıvatası", "olculer": "M6 - M24", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 3570", "ad": "U-Bolt (U Cıvata / Boru Kelepçesi)", "olculer": "M6 - M20", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 975 / 976", "ad": "Saplama / Gijon (1m - 2m - 3m)", "olculer": "M3 - M48", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 938 / 939", "ad": "Çift Taraflı Saplama", "olculer": "M6 - M30", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 580", "ad": "Erkek Mapa (Kaldırma Halkası)", "olculer": "M6 - M48", "resim": "" },
-    { "kategori": "Cıvata", "din": "DIN 908 / 910", "ad": "İmbus ve Altıköşe Kör Tapa Cıvata", "olculer": "M8x1 - M30 / R1/8 - R1", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 934", "ad": "Altıköşe Somun (8 / 10 / 12 Kalite / Paslanmaz)", "olculer": "M2 - M64", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 985 / 982", "ad": "Fiberli Emniyet Somunu (Alçak ve Yüksek Tip)", "olculer": "M3 - M36", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 980", "ad": "Tam Metal (Frenli) Sıkmalı Somun", "olculer": "M5 - M24", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 6923 / 6926", "ad": "Flanşlı ve Fiberli Flanşlı Somun", "olculer": "M4 - M20", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 1587", "ad": "Yüksek Kör (Şapkalı) Somun", "olculer": "M4 - M24", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 315", "ad": "Kelebek (Kulaklı) Somun", "olculer": "M4 - M20", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 936 / 439", "ad": "Kontra (İnce) Altıköşe Somun", "olculer": "M4 - M36", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 928 / 929", "ad": "Kare ve Altıköşe Kaynak Somunu", "olculer": "M4 - M16", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 935 / 979", "ad": "Taçlı (Yarık) Somun", "olculer": "M6 - M48", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 557 / 562", "ad": "Dört Köşe (Kare) Somun", "olculer": "M4 - M16", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 508", "ad": "T Pabuç Kanal Somunu", "olculer": "M6 - M24", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 582", "ad": "Dişi Mapa (Kaldırma Halkası)", "olculer": "M6 - M48", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 6334", "ad": "Uzatma (Saplama Birleştirme) Somunu", "olculer": "M5 - M30", "resim": "" },
-    { "kategori": "Somun", "din": "DIN 1804", "ad": "Kertikli Rulman (KM) Somunu", "olculer": "M10 - M100", "resim": "" },
-    { "kategori": "Somun", "din": "KAFESLİ SOMUN", "ad": "Pano ve Rack Kabin Kafesli Somunu", "olculer": "M5 - M8", "resim": "" },
-    { "kategori": "Somun", "din": "TIRNAKLI SOMUN", "ad": "Mobilya Çakma Tırnaklı Somun", "olculer": "M4 - M10", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 125", "ad": "Standart Düz Pul (Rondela)", "olculer": "M2 - M64", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 9021 / 440", "ad": "Geniş Kenarlı (Karoser) ve Yapı Pulu", "olculer": "M3 - M30", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 127 / 7980", "ad": "Yaylı Rondela (Standart ve İmbus Dar)", "olculer": "M2 - M48", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 6798", "ad": "İçten ve Dıştan Tırtıllı Yıldız Pul", "olculer": "M3 - M24", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 6916 / 7349", "ad": "HV Çelik Konstrüksiyon ve Kalın Takviye Pulu", "olculer": "M6 - M36", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 434 / 435", "ad": "U ve I Profil Konik Kare Pul", "olculer": "M8 - M24", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 988", "ad": "Şim (Hassas Kalınlık Ayar) Pulu", "olculer": "6x12 - 100x125 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 2093", "ad": "Çanak Yay (Belleville Rondela)", "olculer": "8x4,2 - 100x51 mm", "resim": "" },
-    { "kategori": "Pul", "din": "DIN 7603", "ad": "Bakır ve Alüminyum Sızdırmazlık Pulu", "olculer": "4x8 - 48x55 mm", "resim": "" },
-    { "kategori": "Pul", "din": "EPDM PUL", "ad": "Paslanmaz / Galvaniz EPDM Contalı Çatı Pulu", "olculer": "4,8 - 6,3 mm", "resim": "" },
-    { "kategori": "Dübel", "din": "KLİPSLİ DÜBEL", "ad": "Klipsli Çelik Ağır Yük Ankraj Dübeli", "olculer": "M6x45 - M20x200", "resim": "" },
-    { "kategori": "Dübel", "din": "GÖMLEKLİ DÜBEL", "ad": "Gömlekli Civatalı ve Somunlu Çelik Dübel", "olculer": "M6 - M16", "resim": "" },
-    { "kategori": "Dübel", "din": "ÇAKMA DÜBEL", "ad": "İçten Dişli Çelik ve Pirinç Çakma Dübel", "olculer": "M6 - M20", "resim": "" },
-    { "kategori": "Dübel", "din": "KANCALI DÜBEL", "ad": "Açık ve Kapalı Kancalı Çelik Dübel", "olculer": "M6 - M12", "resim": "" },
-    { "kategori": "Dübel", "din": "PLASTİK DÜBEL", "ad": "Standart ve Tuğla (Yıldız / Kanatlı) Plastik Dübel", "olculer": "5 mm - 14 mm", "resim": "" },
-    { "kategori": "Dübel", "din": "ÇİVİLİ DÜBEL", "ad": "Darbeli Çivili Montaj ve Mantolama Dübeli", "olculer": "6x40 - 10x160 mm", "resim": "" },
-    { "kategori": "Dübel", "din": "ALÇIPAN DÜBEL", "ad": "Metal ve Plastik Burgu / Kelebek / Molly Dübel", "olculer": "Standart Ölçüler", "resim": "" },
-    { "kategori": "Dübel", "din": "GAZBETON DÜBEL", "ad": "Ytong (Gazbeton) Metal ve Plastik Dübeli", "olculer": "6 mm - 12 mm", "resim": "" },
-    { "kategori": "Dübel", "din": "KİMYASAL DÜBEL", "ad": "Epoksi / Polyester Kimyasal Dübel Harcı ve Eleği", "olculer": "300 / 345 / 410 ml", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 7337", "ad": "Alüminyum, Çelik, Paslanmaz ve Ahtapot Pop Perçin", "olculer": "3,0x6 - 6,4x30 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "PERÇİN SOMUN", "ad": "Silindir, Havşa ve Altıköşe Perçin Somun", "olculer": "M3 - M12", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 660 / 661", "ad": "Yuvarlak ve Havşa Başlı Dolu Çelik Perçin", "olculer": "3 mm - 16 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 94 / 11024", "ad": "Maşalı Kopilya ve R Firkete Yaylı Kopilya", "olculer": "1x10 - 10x100 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 1481 / 7", "ad": "Yarık Yaylı Pim ve Sertleştirilmiş Silindirik Pim", "olculer": "1,5x6 - 20x100 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 6885 / 6888", "ad": "Paralel Mil Kaması ve Yarım Ay (Woodruff) Kama", "olculer": "2x3,7 - 25x14 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 71412", "ad": "Gresörlük (Düz / 45° / 90° Açılı)", "olculer": "M6 - M10 / R1/8 - R1/4", "resim": "" },
-    { "kategori": "Diğer", "din": "DIN 763 / 741", "ad": "Galvaniz/Paslanmaz Zincir, Halat Klemensi ve Gerdirme", "olculer": "2 mm - 26 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "KELEPÇE", "ad": "Hortum, Boru ve Ağır Hizmet Kelepçesi", "olculer": "8 mm - 250 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "KABLO BAĞI", "ad": "Plastik Kablo Bağı (Cırt Kelepçe - Siyah / Beyaz)", "olculer": "2,5x100 - 9x750 mm", "resim": "" },
-    { "kategori": "Diğer", "din": "POLYAMİD PA6.6", "ad": "Plastik Cıvata, Somun, Pul ve Somun Kapağı", "olculer": "M3 - M36", "resim": "" },
-    { "kategori": "Diğer", "din": "EL TUTAMAĞI", "ad": "Yıldız ve T Tipi Bakalit Sıkma Topuzu", "olculer": "M5 - M12", "resim": "" }
+    {
+      "kategori": "Özel İmalat",
+      "din": "CNC TORNA",
+      "ad": "Teknik Resme/Numuneye Göre Özel Cıvata ve Mil İmalatı",
+      "olculer": "Çelik, Paslanmaz, Pirinç, Alüminyum",
+      "resim": ""
+    },
+    {
+      "kategori": "Özel İmalat",
+      "din": "ÖZEL CIVATA",
+      "ad": "Özel Kafa Formlu, T Başlı, Kare ve Faturalı Cıvatalar",
+      "olculer": "M4 - M64 / Özel Hatve",
+      "resim": ""
+    },
+    {
+      "kategori": "Özel İmalat",
+      "din": "ÖZEL SOMUN",
+      "ad": "CNC Fason Özel Ölçü Somun, Burç ve Flanş İmalatı",
+      "olculer": "Teknik Resme Göre İmalat",
+      "resim": ""
+    },
+    {
+      "kategori": "Özel İmalat",
+      "din": "ÖZEL ANKRAJ",
+      "ad": "L, J ve U Tipi Temel Ankrajı ve Çift Taraflı Saplamalar",
+      "olculer": "M8 - M64 / Özel Boylar",
+      "resim": ""
+    },
+    {
+      "kategori": "Özel İmalat",
+      "din": "ÖZEL PİM",
+      "ad": "Sertleştirilmiş Taşlanmış Özel Pim ve Kama İmalatı",
+      "olculer": "Hassas Toleranslı Üretim",
+      "resim": ""
+    },
+    {
+      "kategori": "Özel İmalat",
+      "din": "ÖZEL TRAPEZ",
+      "ad": "Tek/Çok Ağızlı Trapez Mil, Sonsuz Vida ve Bronz Somun",
+      "olculer": "Sağ / Sol Diş",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 7504-K",
+      "ad": "Altıköşe Başlı Matkap Uçlu (Akıllı) Vida",
+      "olculer": "4,2x13 - 6,3x150 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 7504-P",
+      "ad": "Havşa Başlı Matkap Uçlu (Akıllı) Vida",
+      "olculer": "3,9x13 - 3,9x16 - 3,9x19 - 3,9x22 - 3,9x25 - 3,9x28 - 3,9x32 - 3,9x38 - 4,2x13 - 4,2x16 - 4,2x19 - 4,2x22 - 4,2x25 - 4,2x32 - 4,2x38 - 4,2x45 - 4,2x50 - 4,2x60 - 4,8x16 - 4,8x19 - 4,8x22 - 4,8x25 - 4,8x32 - 4,8x38 - 4,8x45 - 4,8x50 - 4,8x60 - 4,8x70 - 4,8x80 - 4,8x100 - 4,8x120 ",
+      "resim": "/images/1000001366.jpg"
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 7504-N",
+      "ad": "Silindir Başlı Matkap Uçlu (Akıllı) Vida",
+      "olculer": "3,5x13 - 4,8x50 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "PUL BAŞLI",
+      "ad": "Pul Başlı (Flanşlı) Matkap Uçlu Akıllı Vida",
+      "olculer": "4,2x13 - 4,2x50 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "KANATLI AKILLI",
+      "ad": "Kanatlı Havşa Başlı Ahşap-Metal Akıllı Vida",
+      "olculer": "4,2x32 - 6,3x100 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "ÇATI VİDASI",
+      "ad": "EPDM Contalı Sandviç Panel ve Trapez Çatı Vidası",
+      "olculer": "5,5x25 - 6,3x175 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 103",
+      "ad": "Trapez Dişli Mil / Vida (Sağ ve Sol Diş)",
+      "olculer": "Tr10x2 - Tr50x8",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 103 SOMUN",
+      "ad": "Altıköşe Çelik Trapez Somun (Sağ / Sol)",
+      "olculer": "Tr10x2 - Tr50x8",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "BRONZ TRAPEZ",
+      "ad": "Yuvarlak ve Flanşlı Bronz Trapez Somun",
+      "olculer": "Tr10x2 - Tr50x8",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 471",
+      "ad": "Dış (Mil) Segmanı (Yay Çeliği / Paslanmaz)",
+      "olculer": "4 mm - 150 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 472",
+      "ad": "İç (Delik) Segmanı (Yay Çeliği / Paslanmaz)",
+      "olculer": "8 mm - 150 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 6799",
+      "ad": "Ay (E) Segman (Mil Geçme Emniyet Segmanı)",
+      "olculer": "1,5 mm - 30 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 7993",
+      "ad": "Yuvarlak Kesitli Tel Segman (İç / Dış)",
+      "olculer": "6 mm - 100 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 983 / 984",
+      "ad": "Dıştan ve İçten Kulaklı Emniyet Segmanı",
+      "olculer": "10 mm - 100 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 5406",
+      "ad": "MB Rulman Emniyet Pulu",
+      "olculer": "MB00 - MB20",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 7985",
+      "ad": "Yıldız Silindir Başlı Metrik Makine Vidası",
+      "olculer": "M2 - M10",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 965",
+      "ad": "Yıldız Havşa Başlı Metrik Makine Vidası",
+      "olculer": "M2 - M10",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 966",
+      "ad": "Yıldız Havşa Mercimek Başlı Metrik Vida",
+      "olculer": "M2 - M10",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "RYSB",
+      "ad": "Pul Başlı Yıldız Metrik Makine Vidası",
+      "olculer": "M3 - M8",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 84 / 963",
+      "ad": "Düz Tornavida Ağızlı Silindir ve Havşa Vida",
+      "olculer": "M2 - M10",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 7981 / 7982",
+      "ad": "Yıldız Silindir ve Havşa Başlı Sac Vidası",
+      "olculer": "2,2 - 6,3 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "BULDEX",
+      "ad": "Beton ve Pencere Montaj Vidası",
+      "olculer": "7,5x42 - 7,5x212 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "SUNTA VİDASI",
+      "ad": "Yıldız Havşa Başlı Sunta ve MDF Vidası",
+      "olculer": "3,0x12 - 6,0x120 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "ALÇIPAN VİDASI",
+      "ad": "Sivri ve Matkap Uçlu Fosfatlı Alçıpan Vidası",
+      "olculer": "3,5x25 - 3,5x55 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 571",
+      "ad": "Altıköşe Başlı Ağaç (Trifon) Vidası",
+      "olculer": "M5 - M16",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 913 / 914",
+      "ad": "Küt ve Sivri Uçlu Setskur Vida",
+      "olculer": "M3 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "DIN 915 / 916",
+      "ad": "Pim ve Çukur Uçlu Setskur Vida",
+      "olculer": "M3 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Vida",
+      "din": "PIN-TORX",
+      "ad": "Güvenlik (Ortası Pimli Torx) Vidası",
+      "olculer": "M3 - M12",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 933",
+      "ad": "Altıköşe Başlı Tam Diş Cıvata (8.8/10.9/A2-A4)",
+      "olculer": "M1,6 - M64",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 931",
+      "ad": "Altıköşe Başlı Yarım Diş Cıvata (8.8/10.9/A2-A4)",
+      "olculer": "M3 - M64",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 960 / 961",
+      "ad": "Altıköşe Başlı İnce Diş Cıvata (Tam/Yarım Diş)",
+      "olculer": "M8x1 - M24x2",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "ASME B18.2.1",
+      "ad": "Whitworth Altıköşe Cıvata (UNC - UNF)",
+      "olculer": "1/4 - 1 1/2 inç",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 912",
+      "ad": "Allen Başlı İmbus Cıvata (8.8/10.9/12.9/A2-A4)",
+      "olculer": "M1,6 - M64",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 7991",
+      "ad": "Havşa Başlı İmbus Cıvata (10.9 / Paslanmaz)",
+      "olculer": "M3 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "ISO 7380",
+      "ad": "Bombe (Mantar) ve Flanşlı İmbus Cıvata",
+      "olculer": "M3 - M16",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 7984",
+      "ad": "İnce (Alçak) Kafa İmbus Cıvata",
+      "olculer": "M3 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 6921",
+      "ad": "Flanşlı Altıköşe Başlı Cıvata",
+      "olculer": "M5 - M16",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 603",
+      "ad": "Yassı Baş Dibi Dört Köşe Taşıyıcı Cıvata",
+      "olculer": "M5 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 6914",
+      "ad": "HV Çelik Konstrüksiyon Cıvatası (10.9)",
+      "olculer": "M12 - M36",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 609 / 610",
+      "ad": "Altıköşe Başlı Faturalı Geçme Cıvata",
+      "olculer": "M8 - M30",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "ISO 7379",
+      "ad": "Faturalı (Omuzlu) İmbus Kalıp Cıvatası",
+      "olculer": "M5 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 444",
+      "ad": "Gözlü (Delikli) Cıvata",
+      "olculer": "M5 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 186 / 261",
+      "ad": "T Başlı Kanal Cıvatası",
+      "olculer": "M6 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 3570",
+      "ad": "U-Bolt (U Cıvata / Boru Kelepçesi)",
+      "olculer": "M6 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 975 / 976",
+      "ad": "Saplama / Gijon (1m - 2m - 3m)",
+      "olculer": "M3 - M48",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 938 / 939",
+      "ad": "Çift Taraflı Saplama",
+      "olculer": "M6 - M30",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 580",
+      "ad": "Erkek Mapa (Kaldırma Halkası)",
+      "olculer": "M6 - M48",
+      "resim": ""
+    },
+    {
+      "kategori": "Cıvata",
+      "din": "DIN 908 / 910",
+      "ad": "İmbus ve Altıköşe Kör Tapa Cıvata",
+      "olculer": "M8x1 - M30 / R1/8 - R1",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 934",
+      "ad": "Altıköşe Somun (8 / 10 / 12 Kalite / Paslanmaz)",
+      "olculer": "M2 - M64",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 985 / 982",
+      "ad": "Fiberli Emniyet Somunu (Alçak ve Yüksek Tip)",
+      "olculer": "M3 - M36",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 980",
+      "ad": "Tam Metal (Frenli) Sıkmalı Somun",
+      "olculer": "M5 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 6923 / 6926",
+      "ad": "Flanşlı ve Fiberli Flanşlı Somun",
+      "olculer": "M4 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 1587",
+      "ad": "Yüksek Kör (Şapkalı) Somun",
+      "olculer": "M4 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 315",
+      "ad": "Kelebek (Kulaklı) Somun",
+      "olculer": "M4 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 936 / 439",
+      "ad": "Kontra (İnce) Altıköşe Somun",
+      "olculer": "M4 - M36",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 928 / 929",
+      "ad": "Kare ve Altıköşe Kaynak Somunu",
+      "olculer": "M4 - M16",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 935 / 979",
+      "ad": "Taçlı (Yarık) Somun",
+      "olculer": "M6 - M48",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 557 / 562",
+      "ad": "Dört Köşe (Kare) Somun",
+      "olculer": "M4 - M16",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 508",
+      "ad": "T Pabuç Kanal Somunu",
+      "olculer": "M6 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 582",
+      "ad": "Dişi Mapa (Kaldırma Halkası)",
+      "olculer": "M6 - M48",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 6334",
+      "ad": "Uzatma (Saplama Birleştirme) Somunu",
+      "olculer": "M5 - M30",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "DIN 1804",
+      "ad": "Kertikli Rulman (KM) Somunu",
+      "olculer": "M10 - M100",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "KAFESLİ SOMUN",
+      "ad": "Pano ve Rack Kabin Kafesli Somunu",
+      "olculer": "M5 - M8",
+      "resim": ""
+    },
+    {
+      "kategori": "Somun",
+      "din": "TIRNAKLI SOMUN",
+      "ad": "Mobilya Çakma Tırnaklı Somun",
+      "olculer": "M4 - M10",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 125",
+      "ad": "Standart Düz Pul (Rondela)",
+      "olculer": "M2 - M64",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 9021 / 440",
+      "ad": "Geniş Kenarlı (Karoser) ve Yapı Pulu",
+      "olculer": "M3 - M30",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 127 / 7980",
+      "ad": "Yaylı Rondela (Standart ve İmbus Dar)",
+      "olculer": "M2 - M48",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 6798",
+      "ad": "İçten ve Dıştan Tırtıllı Yıldız Pul",
+      "olculer": "M3 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 6916 / 7349",
+      "ad": "HV Çelik Konstrüksiyon ve Kalın Takviye Pulu",
+      "olculer": "M6 - M36",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 434 / 435",
+      "ad": "U ve I Profil Konik Kare Pul",
+      "olculer": "M8 - M24",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 988",
+      "ad": "Şim (Hassas Kalınlık Ayar) Pulu",
+      "olculer": "6x12 - 100x125 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 2093",
+      "ad": "Çanak Yay (Belleville Rondela)",
+      "olculer": "8x4,2 - 100x51 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "DIN 7603",
+      "ad": "Bakır ve Alüminyum Sızdırmazlık Pulu",
+      "olculer": "4x8 - 48x55 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Pul",
+      "din": "EPDM PUL",
+      "ad": "Paslanmaz / Galvaniz EPDM Contalı Çatı Pulu",
+      "olculer": "4,8 - 6,3 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "KLİPSLİ DÜBEL",
+      "ad": "Klipsli Çelik Ağır Yük Ankraj Dübeli",
+      "olculer": "M6x45 - M20x200",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "GÖMLEKLİ DÜBEL",
+      "ad": "Gömlekli Civatalı ve Somunlu Çelik Dübel",
+      "olculer": "M6 - M16",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "ÇAKMA DÜBEL",
+      "ad": "İçten Dişli Çelik ve Pirinç Çakma Dübel",
+      "olculer": "M6 - M20",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "KANCALI DÜBEL",
+      "ad": "Açık ve Kapalı Kancalı Çelik Dübel",
+      "olculer": "M6 - M12",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "PLASTİK DÜBEL",
+      "ad": "Standart ve Tuğla (Yıldız / Kanatlı) Plastik Dübel",
+      "olculer": "5 mm - 14 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "ÇİVİLİ DÜBEL",
+      "ad": "Darbeli Çivili Montaj ve Mantolama Dübeli",
+      "olculer": "6x40 - 10x160 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "ALÇIPAN DÜBEL",
+      "ad": "Metal ve Plastik Burgu / Kelebek / Molly Dübel",
+      "olculer": "Standart Ölçüler",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "GAZBETON DÜBEL",
+      "ad": "Ytong (Gazbeton) Metal ve Plastik Dübeli",
+      "olculer": "6 mm - 12 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Dübel",
+      "din": "KİMYASAL DÜBEL",
+      "ad": "Epoksi / Polyester Kimyasal Dübel Harcı ve Eleği",
+      "olculer": "300 / 345 / 410 ml",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 7337",
+      "ad": "Alüminyum, Çelik, Paslanmaz ve Ahtapot Pop Perçin",
+      "olculer": "3,0x6 - 6,4x30 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "PERÇİN SOMUN",
+      "ad": "Silindir, Havşa ve Altıköşe Perçin Somun",
+      "olculer": "M3 - M12",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 660 / 661",
+      "ad": "Yuvarlak ve Havşa Başlı Dolu Çelik Perçin",
+      "olculer": "3 mm - 16 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 94 / 11024",
+      "ad": "Maşalı Kopilya ve R Firkete Yaylı Kopilya",
+      "olculer": "1x10 - 10x100 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 1481 / 7",
+      "ad": "Yarık Yaylı Pim ve Sertleştirilmiş Silindirik Pim",
+      "olculer": "1,5x6 - 20x100 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 6885 / 6888",
+      "ad": "Paralel Mil Kaması ve Yarım Ay (Woodruff) Kama",
+      "olculer": "2x3,7 - 25x14 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 71412",
+      "ad": "Gresörlük (Düz / 45° / 90° Açılı)",
+      "olculer": "M6 - M10 / R1/8 - R1/4",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "DIN 763 / 741",
+      "ad": "Galvaniz/Paslanmaz Zincir, Halat Klemensi ve Gerdirme",
+      "olculer": "2 mm - 26 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "KELEPÇE",
+      "ad": "Hortum, Boru ve Ağır Hizmet Kelepçesi",
+      "olculer": "8 mm - 250 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "KABLO BAĞI",
+      "ad": "Plastik Kablo Bağı (Cırt Kelepçe - Siyah / Beyaz)",
+      "olculer": "2,5x100 - 9x750 mm",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "POLYAMİD PA6.6",
+      "ad": "Plastik Cıvata, Somun, Pul ve Somun Kapağı",
+      "olculer": "M3 - M36",
+      "resim": ""
+    },
+    {
+      "kategori": "Diğer",
+      "din": "EL TUTAMAĞI",
+      "ad": "Yıldız ve T Tipi Bakalit Sıkma Topuzu",
+      "olculer": "M5 - M12",
+      "resim": ""
+    }
   ]
 }
