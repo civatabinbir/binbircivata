@@ -18,8 +18,8 @@ collections:
             widget: "list"
             summary: "{{fields.din}} - {{fields.ad}}"
             fields:
-              - { label: "Fotoğraf Yükle", name: "resim", widget: "image" }
-              - { label: "Kategori Seç", name: "kategori", widget: "select", options: ["Özel İmalat", "Cıvata", "Vida", "Somun", "Pul", "Dübel", "Diğer"], default: "Cıvata" }
-              - { label: "İlan Başlığı (Ürün Adı)", name: "ad", widget: "string", hint: "Örn: Altı Köşe Başlı Cıvata" }
-              - { label: "DIN / ISO Kodu", name: "din", widget: "string", required: false, hint: "Örn: DIN 933 (Yoksa boş bırakın)" }
-              - { label: "Mevcut Ölçüler", name: "olculer", widget: "string", hint: "Örn: M6x20, M8x30, M10x40" }
+              - { label: "Fotoğraf Yükle", name: "resim", widget: "image", required: false }
+              - { label: "Kategori Seç", name: "kategori", widget: "select", options: ["Özel İmalat", "Cıvata", "Vida", "Somun", "Pul", "Dübel", "Diğer"], default: "Cıvata", required: false }
+              - { label: "İlan Başlığı (Ürün Adı)", name: "ad", widget: "string", required: false }
+              - { label: "DIN / ISO Kodu", name: "din", widget: "string", required: false }
+              - { label: "Mevcut Ölçüler", name: "olculer", widget: "string", required: false }
